@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skydrone — Drone Aerial Video and Photography</title>
+<meta name="description" content="Skydrone captures high-quality aerial shots with professional drone photography and videography, live mapping and certified pilots for any industry or project.">
+<meta name="theme-color" content="#0A1734">
+<link rel="canonical" href="https://skydrone-website-zyberlane.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Skydrone — Drone Aerial Video and Photography">
+<meta property="og:description" content="Professional drone photography, aerial videography and live mapping from certified pilots.">
+<meta property="og:image" content="https://skydrone-website-zyberlane.vercel.app/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap">
+<link rel="preload" as="image" href="hero-1280.webp" imagesrcset="hero-640.webp 640w, hero-960.webp 960w, hero-1280.webp 1280w, hero-1920.webp 1920w" imagesizes="100vw">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-logo" viewBox="0 0 64 40">
+    <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 9h16M46 9h16"/><path d="M4 9v4M60 9v4"/>
+      <circle cx="32" cy="12" r="7"/><path d="M32 5v14M25 12h14"/>
+      <path d="M18 9c4 0 5 3 5 7h18c0-4 1-7 5-7"/>
+      <path d="M27 16v7l-4 9M37 16v7l4 9"/>
+    </g>
+  </symbol>
+  <symbol id="i-cam" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h6l3-4h8l3 4h6v16H3z"/><circle cx="16" cy="18" r="5"/><path d="M9 6 6 3M23 6l3-3"/></g></symbol>
+  <symbol id="i-video" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="16" height="14" rx="2"/><path d="M19 13l8-4v14l-8-4z"/><circle cx="8" cy="6" r="2.2"/><circle cx="15" cy="6" r="2.2"/></g></symbol>
+  <symbol id="i-map" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="24" height="24" rx="2"/><path d="M4 12h24M4 20h24M12 4v24M20 4v24"/><path d="M7 17l5-4 4 6 6-8" stroke-width="2.2"/></g></symbol>
+  <symbol id="i-badge" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5h13l5 5v17H7z"/><path d="M20 5v5h5"/><circle cx="16" cy="19" r="4"/><path d="M16 15v-2M13 22l-1 2M19 22l1 2"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="16" cy="16" r="11"/><path d="M16 9v7l5 3"/></g></symbol>
+  <symbol id="i-range" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="6" r="2.5"/><path d="M16 9v9"/><path d="M8 26c0-5 4-8 8-8s8 3 8 8"/><path d="M4 26h24"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></g></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M9 6l9 6-9 6z" fill="currentColor"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"/></g></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></g></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h2V5h-2a4 4 0 0 0-4 4v2H8v3h2v6h3v-6h2.5l.5-3H13V9a1 1 0 0 1 1-1z" fill="currentColor"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></g></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M5 4l14 16M19 4L5 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><g><rect x="3" y="6" width="18" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M11 10l4 2-4 2z" fill="currentColor"/></g></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><g fill="currentColor"><rect x="4" y="9" width="3" height="11"/><circle cx="5.5" cy="5.5" r="1.8"/><path d="M10 9h3v1.6A3.6 3.6 0 0 1 19 13v7h-3v-6a1.6 1.6 0 0 0-3 0v6h-3z"/></g></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.6" stroke-linecap="round"/></g></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="#top" aria-label="Skydrone home">
+      <svg class="brand__mark" viewBox="0 0 64 40"><use href="#i-logo"/></svg>
+      <span class="brand__word">Skydrone</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#top">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#projects">Projects</a>
+      <div class="nav__dd">
+        <button type="button" aria-expanded="false" aria-controls="dd-pages">Pages <svg viewBox="0 0 24 24" class="ic"><use href="#i-chev"/></svg></button>
+        <div class="dd" id="dd-pages"><a href="#pricing">Pricing</a><a href="#pilots">Our Team</a><a href="#gallery">Gallery</a><a href="#booking">Booking</a></div>
+      </div>
+      <div class="nav__dd">
+        <button type="button" aria-expanded="false" aria-controls="dd-blog">Blog <svg viewBox="0 0 24 24" class="ic"><use href="#i-chev"/></svg></button>
+        <div class="dd" id="dd-blog"><a href="#stories">Stories</a><a href="#projects">Latest Project</a></div>
+      </div>
+      <a href="#fleet">System</a>
+      <a href="#booking">Contact Us</a>
+    </nav>
+    <div class="hdr__act">
+      <a class="btn btn--dark btn--sm" href="#booking">Get Started <svg viewBox="0 0 24 24" class="ic"><use href="#i-arrow"/></svg></a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" class="ic"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" hidden>
+  <div class="mnav__top">
+    <a class="brand" href="#top"><svg class="brand__mark" viewBox="0 0 64 40"><use href="#i-logo"/></svg><span class="brand__word">Skydrone</span></a>
+    <button class="burger burger--x" id="mnavClose" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" class="ic"><use href="#i-close"/></svg></button>
+  </div>
+  <nav class="mnav__links" aria-label="Mobile">
+    <a href="#top">Home</a><a href="#about">About Us</a><a href="#projects">Projects</a><a href="#pricing">Pricing</a><a href="#fleet">System</a><a href="#gallery">Gallery</a><a href="#pilots">Our Team</a><a href="#stories">Stories</a><a href="#booking">Contact Us</a>
+  </nav>
+  <a class="btn btn--dark mnav__cta" href="#booking">Get Started <svg viewBox="0 0 24 24" class="ic"><use href="#i-arrow"/></svg></a>
+</div>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero__media">
+      <img src="hero-1280.webp" srcset="hero-640.webp 640w, hero-960.webp 960w, hero-1280.webp 1280w, hero-1920.webp 1920w" sizes="100vw" width="1672" height="711" alt="A white camera drone hovering above green mountains under a blue sky" fetchpriority="high">
+      <span class="hero__tint"></span>
+    </div>
+    <div class="wrap hero__in">
+      <p class="eyebrow eyebrow--light reveal-up">Welcome to Skydrone</p>
+      <h1 class="hero__title" data-split>Drone Aerial Video and Photography</h1>
+      <p class="hero__sub reveal-up">Capture high-quality aerial shots with professional drone photography and videography services, perfect for any industry or project</p>
+      <div class="hero__cta reveal-up">
+        <a class="btn btn--white" href="#booking">Book Now <svg viewBox="0 0 24 24" class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost-light" href="#about">Explore More <svg viewBox="0 0 24 24" class="ic"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="services" id="services">
+      <div class="wrap services__grid">
+        <article class="svc reveal-up"><svg class="svc__ic" viewBox="0 0 32 32"><use href="#i-cam"/></svg><div><h3>Aerial Photography</h3><p>Capture breathtaking aerial images with sharp detail</p><a class="link-u" href="#pricing">View Service</a></div></article>
+        <article class="svc reveal-up"><svg class="svc__ic" viewBox="0 0 32 32"><use href="#i-video"/></svg><div><h3>Aerial Videography</h3><p>Produce smooth, cinematic drone footage with precision</p><a class="link-u" href="#pricing">View Service</a></div></article>
+        <article class="svc reveal-up"><svg class="svc__ic" viewBox="0 0 32 32"><use href="#i-map"/></svg><div><h3>Live Mapping</h3><p>Generate accurate, real-time aerial maps for any project</p><a class="link-u" href="#pricing">View Service</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec about" id="about">
+    <div class="wrap">
+      <p class="eyebrow"><svg class="eyebrow__ic" viewBox="0 0 64 40"><use href="#i-logo"/></svg>Who we are</p>
+      <h2 class="h2" data-split>About Skydrone</h2>
+      <div class="about__grid">
+        <div class="about__media">
+          <figure class="about__shot" data-clip>
+            <img src="about-main-720.webp" srcset="about-main-480.webp 480w, about-main-720.webp 720w, about-main-960.webp 960w" sizes="(max-width:860px) 100vw, 38vw" width="744" height="931" alt="A drone hovering above an open hand at golden hour" loading="lazy" decoding="async">
+          </figure>
+          <div class="about__card">
+            <div class="about__card-txt">
+              <h3>Capturing the Sky Since 2020</h3>
+              <p>We elevate visual storytelling with cutting-edge drone technology</p>
+            </div>
+            <button class="about__thumb" type="button" aria-label="Play the Skydrone showreel">
+              <img src="about-thumb-480.webp" srcset="about-thumb-480.webp 480w, about-thumb-720.webp 720w" sizes="160px" width="1400" height="787" alt="A pilot holding a drone controller in the field" loading="lazy" decoding="async">
+              <span class="play"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+            </button>
+          </div>
+        </div>
+        <div class="about__body">
+          <h3 class="about__lead" data-split>Elevating Visual Storytelling with Professional Drone Services</h3>
+          <p class="lede">We bring unique perspectives to life through high-quality aerial imagery, transforming the way you see the world from above</p>
+          <ul class="certs">
+            <li class="reveal-up"><svg class="certs__ic" viewBox="0 0 32 32"><use href="#i-badge"/></svg><div><h4>Federal Aviation Administration (FAA) – USA</h4><p>We are FAA-certified to operate drones safely for commercial use</p></div></li>
+            <li class="reveal-up"><svg class="certs__ic" viewBox="0 0 32 32"><use href="#i-badge"/></svg><div><h4>Civil Aviation Authority (CAA) – UK</h4><p>We hold CAA approval, ensuring safe and legal drone operations</p></div></li>
+            <li class="reveal-up"><svg class="certs__ic" viewBox="0 0 32 32"><use href="#i-badge"/></svg><div><h4>European Union Aviation Safety Agency (EASA) – EU</h4><p>We comply with EASA regulations for safe and certified drone flights</p></div></li>
+            <li class="reveal-up"><svg class="certs__ic" viewBox="0 0 32 32"><use href="#i-badge"/></svg><div><h4>CASA (Civil Aviation Safety Authority) – Australia</h4><p>We are CASA-licensed, meeting Australia's strict drone safety rules.</p></div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat reveal-up"><p class="stat__num" data-count="5" data-suffix="+">5+</p><h4>Years Experience</h4><p>We've successfully completed over 500 aerial projects, delivering exceptional results globally</p></div>
+        <div class="stat reveal-up"><p class="stat__num" data-count="3" data-suffix="K+">3K+</p><h4>Flight Hours</h4><p>With over 3,000 hours of aerial footage, we bring a wealth of experience to every project</p></div>
+        <div class="stat reveal-up"><p class="stat__num" data-count="98" data-suffix="%">98%</p><h4>Client Satisfaction</h4><p>Our clients trust us with their projects, boasting a 98% satisfaction rate globally</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--soft fleet" id="fleet">
+    <div class="wrap">
+      <div class="sec__head sec__head--center">
+        <p class="eyebrow"><svg class="eyebrow__ic" viewBox="0 0 64 40"><use href="#i-logo"/></svg>Featured drone</p>
+        <h2 class="h2" data-split>Skydrone Fleet</h2>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Drone models">
+        <button class="tab is-on" role="tab" aria-selected="true" aria-controls="fleet-panel" id="tab-1" data-drone="phantom">DJI Phantom 4 Pro</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="fleet-panel" id="tab-2" data-drone="air2">DJI Mavic Air 2</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="fleet-panel" id="tab-3" data-drone="matrice">DJI Matrice 300 RTK</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="fleet-panel" id="tab-4" data-drone="mavic3">DJI Mavic 3</button>
+        <span class="tabs__ink" aria-hidden="true"></span>
+      </div>
+      <div class="fleet__grid" id="fleet-panel" role="tabpanel" aria-labelledby="tab-1">
+        <div class="feat feat--a">
+          <svg class="feat__ic" viewBox="0 0 32 32"><use href="#i-cam"/></svg>
+          <h3 data-f="photo-t">Photo Quality - 20 MP</h3><p data-f="photo-d">Capture every detail with a high-resolution 20 MP camera for crisp and vibrant shots</p>
+        </div>
+        <div class="feat feat--c">
+          <svg class="feat__ic" viewBox="0 0 32 32"><use href="#i-clock"/></svg>
+          <h3 data-f="time-t">Flight Time - 32 min</h3><p data-f="time-d">Stay airborne for up to 32 minutes, ensuring longer and more dynamic aerial captures</p>
+        </div>
+        <figure class="fleet__media" data-drone-img>
+          <img src="fleet-720.webp" srcset="fleet-480.webp 480w, fleet-720.webp 720w, fleet-900.webp 900w" sizes="(max-width:860px) 70vw, 32vw" width="1254" height="1254" alt="A white camera drone from the Skydrone fleet" loading="lazy" decoding="async">
+        </figure>
+        <div class="feat feat--b">
+          <svg class="feat__ic" viewBox="0 0 32 32"><use href="#i-video"/></svg>
+          <h3 data-f="video-t">Video Quality - 4K @60fps</h3><p data-f="video-d">Record ultra-smooth 4K @60fps footage with rich colors and cinematic-level clarity.</p>
+        </div>
+        <div class="feat feat--d">
+          <svg class="feat__ic" viewBox="0 0 32 32"><use href="#i-range"/></svg>
+          <h3 data-f="range-t">Flight Range - 7 km</h3><p data-f="range-d">Fly confidently with a 7 km transmission range for stable, long-distance exploration</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec projects" id="projects">
+    <div class="wrap">
+      <div class="sec__head sec__head--row">
+        <div>
+          <p class="eyebrow"><svg class="eyebrow__ic" viewBox="0 0 64 40"><use href="#i-logo"/></svg>Latest project</p>
+          <h2 class="h2" data-split>Skydrone Projects</h2>
+        </div>
+        <a class="btn btn--ghost" href="#gallery">See More <svg viewBox="0 0 24 24" class="ic"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="proj__grid">
+        <article class="card reveal-up">
+          <a class="card__media" href="#projects" data-modal="p1"><img src="proj-1-720.webp" srcset="proj-1-480.webp 480w, proj-1-720.webp 720w, proj-1-900.webp 900w" sizes="(max-width:860px) 100vw, 30vw" width="839" height="1049" alt="Aerial view of a rocky coastline with yachts moored in turquoise water" loading="lazy" decoding="async"></a>
+          <h3><a href="#projects" data-modal="p1">Yacht Festival 2024</a></h3>
+          <p class="meta">Aerial Photography - October 19, 2024</p>
+          <p class="card__p">Stunning aerial shots capturing the grandeur and excitement of luxury yachts in action</p>
+          <a class="link-u" href="#projects" data-modal="p1">Read More</a>
+        </article>
+        <article class="card reveal-up">
+          <a class="card__media" href="#projects" data-modal="p2"><img src="proj-2-720.webp" srcset="proj-2-480.webp 480w, proj-2-720.webp 720w, proj-2-900.webp 900w" sizes="(max-width:860px) 100vw, 30vw" width="746" height="933" alt="Aerial view of a beachfront resort with pools and palm trees" loading="lazy" decoding="async"></a>
+          <h3><a href="#projects" data-modal="p2">Luxury Resort Ad</a></h3>
+          <p class="meta">Aerial Videography - November 21, 2024</p>
+          <p class="card__p">Captivating aerial videography showcasing exclusive beachfront and scenic resorts</p>
+          <a class="link-u" href="#projects" data-modal="p2">Read More</a>
+        </article>
+        <article class="card reveal-up">
+          <a class="card__media" href="#projects" data-modal="p3"><img src="proj-3-720.webp" srcset="proj-3-480.webp 480w, proj-3-720.webp 720w, proj-3-900.webp 900w" sizes="(max-width:860px) 100vw, 30vw" width="630" height="788" alt="Aerial view of green farmland with crop rows and a service road" loading="lazy" decoding="async"></a>
+          <h3><a href="#projects" data-modal="p3">Agricultural Land Mapping</a></h3>
+          <p class="meta">Live Mapping - December 25, 2024</p>
+          <p class="card__p">Precision mapping for farm management, crop health monitoring, and yield analysis</p>
+          <a class="link-u" href="#projects" data-modal="p3">Read More</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec gallery" id="gallery">
+    <div class="wrap">
+      <p class="eyebrow"><svg class="eyebrow__ic" viewBox="0 0 64 40"><use href="#i-logo"/></svg>Our gallery</p>
+      <h2 class="h2" data-split>Skydrone Shots</h2>
+      <div class="gallery__intro">
+        <div class="gallery__copy">
+          <h3 data-split>Elevate Your Perspective with Our Captivating Aerial Gallery</h3>
+          <p class="lede">Dive into a collection of mesmerizing aerial shots, featuring breathtaking landscapes, dynamic cityscapes, and architectural wonders, all captured with the latest drone technology for stunning clarity and detail</p>
+          <div class="gallery__act">
+            <a class="btn btn--dark" href="#gallery-grid">2K+ More Shots <svg viewBox="0 0 24 24" class="ic"><use href="#i-arrow"/></svg></a>
+            <span class="socials socials--ring" aria-hidden="true">
+              <span class="social"><svg viewBox="0 0 24 24"><use href="#i-fb"/></svg></span>
+              <span class="social"><svg viewBox="0 0 24 24"><use href="#i-ig"/></svg></span>
+              <span class="social"><svg viewBox="0 0 24 24"><use href="#i-x"/></svg></span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="masonry" id="gallery-grid">
+        <figure class="m m1" data-parallax="0.06"><img src="gal-snow-720.webp" srcset="gal-snow-480.webp 480w, gal-snow-720.webp 720w, gal-snow-900.webp 900w" sizes="(max-width:860px) 50vw, 23vw" width="1400" height="1050" alt="Aerial view of a snow covered mountain forest" loading="lazy" decoding="async"></figure>
+        <figure class="m m2" data-parallax="0.12"><img src="gal-lighthouse-720.webp" srcset="gal-lighthouse-480.webp 480w, gal-lighthouse-720.webp 720w, gal-lighthouse-900.webp 900w" sizes="(max-width:860px) 50vw, 23vw" width="702" height="937" alt="A lighthouse standing on rocks in the sea, seen from above" loading="lazy" decoding="async"></figure>
+        <div class="m m3 stat-block"><p class="stat__num" data-count="3" data-suffix="K+">3K+</p><p>Hours of Flight Time</p></div>
+        <figure class="m m4" data-parallax="0.05"><img src="gal-city-720.webp" srcset="gal-city-480.webp 480w, gal-city-720.webp 720w, gal-city-900.webp 900w" sizes="(max-width:860px) 50vw, 23vw" width="1397" height="1048" alt="Top down aerial view of dense city rooftops" loading="lazy" decoding="async"></figure>
+        <div class="m m5 stat-block"><p class="stat__num" data-count="2" data-suffix="K+">2K+</p><p>Aerial Shots Captured</p></div>
+        <figure class="m m6" data-parallax="0.09"><img src="gal-boat-960.webp" srcset="gal-boat-640.webp 640w, gal-boat-960.webp 960w, gal-boat-1280.webp 1280w" sizes="(max-width:860px) 100vw, 48vw" width="1400" height="787" alt="A speedboat cutting a white wake across turquoise water" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--soft why" id="why">
+    <div class="wrap">
+      <p class="eyebrow"><svg class="eyebrow__ic" viewBox="0 0 64 40"><use href="#i-logo"/></svg>Why choose us</p>
+      <h2 class="h2" data-split>Why Skydrone</h2>
+      <div class="why__grid">
+        <div class="why__cards">
+          <article class="why__card reveal-up"><span class="why__n">— 01</span><h3>Top Quality</h3><p>Skydrone delivers unmatched aerial photography and videography with precision and skill</p></article>
+          <article class="why__card reveal-up"><span class="why__n">— 02</span><h3>Creative Vision</h3><p>We turn your ideas into breathtaking aerial shots, offering innovative solutions for all</p></article>
+          <article class="why__card reveal-up"><span class="why__n">— 03</span><h3>Professional Service</h3><p>Our team of certified drone pilots ensures safe, reliable, and stunning results for every project</p></article>
+          <article class="why__card reveal-up"><span class="why__n">— 04</span><h3>Reliable Technology</h3><p>Skydrone uses cutting-edge drones and equipment to provide exceptional and detailed visuals</p></article>
+        </div>
+        <div class="why__side">
+          <figure class="why__shot" data-clip><img src="why-960.webp" srcset="why-640.webp 640w, why-960.webp 960w, why-1280.webp 1280w" sizes="(max-width:860px) 100vw, 46vw" width="1400" height="875" alt="A pilot flying a drone with a headset on a clear day" loading="lazy" decoding="async"></figure>
+          <p class="lede">Skydrone offers top-notch aerial services with cutting-edge technology, skilled pilots, and exceptional customer care for every project</p>
+          <div class="why__act">
+            <a class="btn btn--dark" href="#booking">Get Started <svg viewBox="0 0 24 24" class="ic"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="#about">Learn More <svg viewBox="0 0 24 24" class="ic"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pricing" id="pricing">
+    <div class="wrap">
+      <div class="sec__head sec__head--center">
+        <p class="eyebrow"><svg class="eyebrow__ic" viewBox="0 0 64 40"><use href="#i-logo"/></svg>Pricing plan</p>
+        <h2 class="h2" data-split>Skydrone Pricing</h2>
+      </div>
+      <div class="plans">
+        <article class="plan reveal-up">
+          <h3>Aerial Photography</h3>
+          <p class="plan__p">Capture breathtaking aerial shots with high-quality photography for any project</p>
+          <p class="plan__from">Start from</p>
+          <p class="plan__price">$200 <span>/project</span></p>
+          <hr>
+          <p class="plan__inc">Includes:</p>
+          <ul class="ticks">
+            <li>High-resolution aerial photography (20MP+)</li>
+            <li>Professional color correction &amp; retouching</li>
+            <li>Up to 60 minutes of flight time per session</li>
+            <li>Multiple angle shots for the best composition</li>
+            <li>Full copyright &amp; licensing for commercial use</li>
+          </ul>
+          <a class="btn btn--dark btn--full" href="#booking">Get Started <svg viewBox="0 0 24 24" class="ic"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="plan plan--featured reveal-up">
+          <h3>Aerial Videography</h3>
+          <p class="plan__p">Create cinematic drone videos with smooth, high-resolution 4K footage for any use</p>
+          <p class="plan__from">Start from</p>
+          <p class="plan__price">$325 <span>/project</span></p>
+          <hr>
+          <p class="plan__inc">Includes:</p>
+          <ul class="ticks">
+            <li>4K Ultra HD aerial video recording</li>
+            <li>Professional video stabilization &amp; editing</li>
+            <li>Up to 90 minutes of flight time per session</li>
+            <li>Dynamic aerial shots with maneuvers</li>
+            <li>Full post-production &amp; color grading</li>
+          </ul>
+          <a class="btn btn--white btn--full" href="#booking">Get Started <svg viewBox="0 0 24 24" class="ic"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="plan reveal-up">
+          <h3>Live Mapping</h3>
+          <p class="plan__p">Generate accurate aerial maps and 3D models using professional drone imaging tools</p>
+          <p class="plan__from">Start from</p>
+          <p class="plan__price">$245 <span>/project</span></p>
+          <hr>
+          <p class="plan__inc">Includes:</p>
+          <ul class="ticks">
+            <li>High-resolution aerial mapping &amp; 3D modeling</li>
+            <li>Precision GPS-based data collection</li>
+            <li>Advanced topographic &amp; landscape analysis</li>
+            <li>Up to 120 minutes of flight time per session</li>
+            <li>Raw data &amp; processed mapping reports</li>
+          </ul>
+          <a class="btn btn--dark btn--full" href="#booking">Get Started <svg viewBox="0 0 24 24" class="ic"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pilots" id="pilots">
+    <div class="wrap">
+      <div class="sec__head sec__head--center">
+        <p class="eyebrow"><svg class="eyebrow__ic" viewBox="0 0 64 40"><use href="#i-logo"/></svg>Our team</p>
+        <h2 class="h2" data-split>Skydrone Pilots</h2>
+      </div>
+      <div class="pilots__grid">
+        <article class="pilot reveal-up">
+          <figure class="pilot__ph"><img src="pilot-1-480.webp" srcset="pilot-1-320.webp 320w, pilot-1-480.webp 480w, pilot-1-640.webp 640w" sizes="(max-width:860px) 40vw, 16vw" width="1400" height="1866" alt="Michael Carter, lead drone pilot" loading="lazy" decoding="async"></figure>
+          <div class="pilot__body">
+            <h3>Michael Carter</h3><p class="pilot__role">Lead Drone Pilot</p>
+            <div class="skill"><div class="skill__row"><span>Aerial Photography</span><span>90%</span></div><span class="bar"><i data-w="90"></i></span></div>
+            <div class="skill"><div class="skill__row"><span>Aerial Videography</span><span>80%</span></div><span class="bar"><i data-w="80"></i></span></div>
+            <div class="skill"><div class="skill__row"><span>Live Mapping</span><span>100%</span></div><span class="bar"><i data-w="100"></i></span></div>
+          </div>
+        </article>
+        <article class="pilot reveal-up">
+          <figure class="pilot__ph"><img src="pilot-2-480.webp" srcset="pilot-2-320.webp 320w, pilot-2-480.webp 480w, pilot-2-640.webp 640w" sizes="(max-width:860px) 40vw, 16vw" width="1400" height="1866" alt="Daniel Foster, aerial cinematographer" loading="lazy" decoding="async"></figure>
+          <div class="pilot__body">
+            <h3>Daniel Foster</h3><p class="pilot__role">Aerial Cinematographer</p>
+            <div class="skill"><div class="skill__row"><span>Aerial Photography</span><span>70%</span></div><span class="bar"><i data-w="70"></i></span></div>
+            <div class="skill"><div class="skill__row"><span>Aerial Videography</span><span>98%</span></div><span class="bar"><i data-w="98"></i></span></div>
+            <div class="skill"><div class="skill__row"><span>Live Mapping</span><span>80%</span></div><span class="bar"><i data-w="80"></i></span></div>
+          </div>
+        </article>
+        <article class="pilot reveal-up">
+          <figure class="pilot__ph"><img src="pilot-3-480.webp" srcset="pilot-3-320.webp 320w, pilot-3-480.webp 480w, pilot-3-640.webp 640w" sizes="(max-width:860px) 40vw, 16vw" width="700" height="934" alt="Ryan Mitchell, flight operations specialist" loading="lazy" decoding="async"></figure>
+          <div class="pilot__body">
+            <h3>Ryan Mitchell</h3><p class="pilot__role">Flight Operations Specialist</p>
+            <div class="skill"><div class="skill__row"><span>Aerial Photography</span><span>70%</span></div><span class="bar"><i data-w="70"></i></span></div>
+            <div class="skill"><div class="skill__row"><span>Aerial Videography</span><span>80%</span></div><span class="bar"><i data-w="80"></i></span></div>
+            <div class="skill"><div class="skill__row"><span>Live Mapping</span><span>87%</span></div><span class="bar"><i data-w="87"></i></span></div>
+          </div>
+        </article>
+        <article class="pilot reveal-up">
+          <figure class="pilot__ph"><img src="pilot-4-480.webp" srcset="pilot-4-320.webp 320w, pilot-4-480.webp 480w, pilot-4-640.webp 640w" sizes="(max-width:860px) 40vw, 16vw" width="1312" height="1750" alt="James Walker, drone imaging expert" loading="lazy" decoding="async"></figure>
+          <div class="pilot__body">
+            <h3>James Walker</h3><p class="pilot__role">Drone Imaging Expert</p>
+            <div class="skill"><div class="skill__row"><span>Aerial Photography</span><span>99%</span></div><span class="bar"><i data-w="99"></i></span></div>
+            <div class="skill"><div class="skill__row"><span>Aerial Videography</span><span>80%</span></div><span class="bar"><i data-w="80"></i></span></div>
+            <div class="skill"><div class="skill__row"><span>Live Mapping</span><span>88%</span></div><span class="bar"><i data-w="88"></i></span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--soft stories" id="stories">
+    <div class="wrap">
+      <p class="eyebrow"><svg class="eyebrow__ic" viewBox="0 0 64 40"><use href="#i-logo"/></svg>Testimonial</p>
+      <h2 class="h2" data-split>Skydrone Stories</h2>
+      <div class="stories__grid">
+        <article class="story reveal-up"><p>"Skydrone's aerial shots transformed our project completely! The quality, precision, and cinematic feel truly made our visuals stand out."</p><div class="story__who"><img src="avatar-1-160.webp" width="160" height="160" alt="" loading="lazy"><div><h4>James Carter</h4><span>— Creative Director</span></div></div></article>
+        <article class="story reveal-up"><p>"Their drone service exceeded our expectations! The stunning aerial shots and smooth video footage brought our marketing campaign to life."</p><div class="story__who"><img src="avatar-2-160.webp" width="160" height="160" alt="" loading="lazy"><div><h4>Emily Roberts</h4><span>— Marketing Manager</span></div></div></article>
+        <article class="story reveal-up"><p>"Professional, skilled, and detail-oriented! Skydrone captured breathtaking aerial shots that enhanced the appeal of our real estate listings."</p><div class="story__who"><img src="avatar-3-160.webp" width="160" height="160" alt="" loading="lazy"><div><h4>Daniel Foster</h4><span>— Real Estate Agent</span></div></div></article>
+        <article class="story reveal-up"><p>"Skydrone delivered beyond what we imagined! The aerial footage from our event was sharp, and added a whole new perspective to our coverage."</p><div class="story__who"><img src="avatar-4-160.webp" width="160" height="160" alt="" loading="lazy"><div><h4>Sophia Mitchell</h4><span>— Event Planner</span></div></div></article>
+        <article class="story reveal-up"><p>"From consultation to final delivery, Skydrone was outstanding. Their high-quality drone footage gave our documentary a stunning, cinematic touch."</p><div class="story__who"><img src="avatar-5-160.webp" width="160" height="160" alt="" loading="lazy"><div><h4>Ryan Adams</h4><span>— Filmmaker</span></div></div></article>
+        <article class="story reveal-up"><p>"I was amazed by Skydrone's expertise! The drone shots added a unique and breathtaking perspective to our wedding video, making it truly unforgettable."</p><div class="story__who"><img src="avatar-6-160.webp" width="160" height="160" alt="" loading="lazy"><div><h4>Olivia Bennett</h4><span>— Wedding Photographer</span></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec booking" id="booking">
+    <div class="wrap">
+      <p class="eyebrow"><svg class="eyebrow__ic" viewBox="0 0 64 40"><use href="#i-logo"/></svg>Booking form</p>
+      <h2 class="h2" data-split>Skydrone Booking</h2>
+      <div class="booking__grid">
+        <div class="booking__side">
+          <figure class="booking__shot" data-clip><img src="booking-720.webp" srcset="booking-480.webp 480w, booking-720.webp 720w, booking-960.webp 960w" sizes="(max-width:860px) 100vw, 40vw" width="746" height="933" alt="A camera drone flying through soft clouds" loading="lazy" decoding="async"></figure>
+          <h3 data-split>Let's Get Started</h3>
+          <p class="lede">Elevate your visuals with professional drone shots—tell us your needs, and we'll handle the rest</p>
+          <div class="contact">
+            <a class="contact__item" href="tel:+1467327286388"><span class="contact__ic"><svg viewBox="0 0 24 24"><use href="#i-phone"/></svg></span><span><b>Phone Number</b><i>(467) 327 286 388</i></span></a>
+            <a class="contact__item" href="mailto:hi@skydrone.com"><span class="contact__ic"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg></span><span><b>Business Email</b><i>hi@skydrone.com</i></span></a>
+          </div>
+        </div>
+        <form class="form" id="bookForm" novalidate>
+          <div class="form__grid">
+            <label class="field"><span>Full Name</span><input type="text" name="name" placeholder="e.g. John Doe" required></label>
+            <label class="field"><span>Email</span><input type="email" name="email" placeholder="e.g. hello@skydrone.com" required></label>
+            <label class="field"><span>Phone</span><input type="tel" name="phone" placeholder="e.g. +1 97 297 874"></label>
+            <label class="field"><span>Gender</span><span class="sel"><select name="gender"><option value="">Select</option><option>Female</option><option>Male</option><option>Prefer not to say</option></select><svg viewBox="0 0 24 24" class="ic"><use href="#i-chev"/></svg></span></label>
+            <label class="field"><span>Pick Date</span><input type="date" name="date"></label>
+            <label class="field"><span>Service</span><span class="sel"><select name="service"><option value="">Select</option><option>Aerial Photography</option><option>Aerial Videography</option><option>Live Mapping</option></select><svg viewBox="0 0 24 24" class="ic"><use href="#i-chev"/></svg></span></label>
+            <label class="field field--full"><span>Message</span><textarea name="message" rows="3" placeholder="Write your message here ..."></textarea></label>
+          </div>
+          <button class="btn btn--dark" type="submit">Book Now</button>
+          <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__grid">
+      <div class="ftr__brand">
+        <a class="brand brand--light" href="#top"><svg class="brand__mark" viewBox="0 0 64 40"><use href="#i-logo"/></svg><span class="brand__word">Skydrone</span></a>
+        <p class="ftr__addr">Studio 11 Russell Square<br>Thompsonside W6 7PR</p>
+        <p class="ftr__lbl">Phone Number:<br><a href="tel:+1467327286388">(467) 327 286 388</a></p>
+        <p class="ftr__lbl">Business Email:<br><a href="mailto:hi@skydrone.com">hi@skydrone.com</a></p>
+        <p class="ftr__legal"><button class="link-f" type="button" data-legal="gdpr">GDPR</button><button class="link-f" type="button" data-legal="privacy">Privacy policy</button><button class="link-f" type="button" data-legal="terms">Term &amp; Conditions</button></p>
+      </div>
+      <nav class="ftr__col" aria-label="Company"><h4>Company</h4><a href="#about">About</a><a href="#pilots">Career <em>New</em></a><a href="#stories">Review</a><a href="#pilots">Team</a></nav>
+      <nav class="ftr__col" aria-label="Quick access"><h4>Quick Access</h4><a href="#top">Home</a><a href="#pricing">Pricing</a><a href="#booking">Booking</a><a href="#stories">Blog</a></nav>
+      <nav class="ftr__col" aria-label="Service"><h4>Service</h4><a href="#pricing">Aerial Photography</a><a href="#pricing">Aerial Videography</a><a href="#pricing">Live Mapping</a><a href="#fleet">Drone Show</a></nav>
+    </div>
+    <div class="ftr__bar">
+      <p class="ftr__copy">© 2025 Skydrone. Concept project.</p>
+      <div class="ftr__right">
+        <span class="ftr__follow">Follow us</span>
+        <span class="socials" aria-hidden="true"><span class="social"><svg viewBox="0 0 24 24"><use href="#i-fb"/></svg></span><span class="social"><svg viewBox="0 0 24 24"><use href="#i-ig"/></svg></span><span class="social"><svg viewBox="0 0 24 24"><use href="#i-x"/></svg></span><span class="social"><svg viewBox="0 0 24 24"><use href="#i-yt"/></svg></span><span class="social"><svg viewBox="0 0 24 24"><use href="#i-in"/></svg></span></span>
+        <button class="credit" type="button" id="creditBtn" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><use href="#i-info"/></svg></button>
+        <a class="ftr__pres" href="https://zyberlane.com" target="_blank" rel="noopener">Presented by Zyberlane</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<dialog class="dlg" id="creditDlg" aria-labelledby="creditTitle">
+  <div class="dlg__in">
+    <button class="dlg__x" type="button" aria-label="Close" data-close><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+    <h2 id="creditTitle">Credits</h2>
+    <p>Skydrone is an independent concept project built by Zyberlane. It is not affiliated with, commissioned by or endorsed by any other studio.</p>
+    <h3>Design</h3><p>Inspired by Deverust Studio's Skydrone template kit. Design adapted by Zyberlane as an independent concept project.</p>
+    <h3>Photography</h3><p>Photographs and drone imagery are free-licence stock (Pexels) plus Zyberlane studio renders, used here for demonstration only.</p>
+    <h3 id="legal">Terms &amp; conditions</h3><p>Prices, services and availability shown are illustrative content for a concept project. Nothing on this site is an offer, and the booking form is a demonstration that sends no data anywhere.</p>
+    <h3>Privacy</h3><p>This site sets no cookies, runs no analytics and stores nothing you type. The booking form never leaves your browser.</p>
+    <h3>Copyright</h3><p>© 2025 Skydrone concept project, presented by Zyberlane. Photography under the Pexels licence; all other content and code © Zyberlane.</p>
+  </div>
+</dialog>
+
+<dialog class="dlg dlg--proj" id="projDlg" aria-labelledby="projTitle">
+  <div class="dlg__in">
+    <button class="dlg__x" type="button" aria-label="Close" data-close><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+    <p class="meta" id="projMeta"></p>
+    <h2 id="projTitle"></h2>
+    <img id="projImg" src="" alt="" width="900" height="1125">
+    <p id="projBody"></p>
+  </div>
+</dialog>
+
+<script src="gsap.min.js"></script>
+<script src="ScrollTrigger.min.js"></script>
+<script src="lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
