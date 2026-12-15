@@ -1,0 +1,25 @@
+name: Clean file names
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Strip upload index prefixes
+        run: |
+          git config user.name "Zyberlane"
+          git config user.email "dilux@zyberlane.com"
+          git rm -q --ignore-unmatch .gitkeep
+          for f in *; do
+            if [ -f "$f" ]; then
+              case "$f" in
+                [0-9]*-*) n="${f#*-}"; git mv "$f" "$n"; echo "$f -> $n";;
+              esac
+            fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "Use clean file names"
+            git push
+          fi
