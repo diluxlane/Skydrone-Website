@@ -409,14 +409,14 @@
           <h3 data-split>Let's Get Started</h3>
           <p class="lede">Elevate your visuals with professional drone shots—tell us your needs, and we'll handle the rest</p>
           <div class="contact">
-            <a class="contact__item" href="tel:+1467327286388"><span class="contact__ic"><svg viewBox="0 0 24 24"><use href="#i-phone"/></svg></span><span><b>Phone Number</b><i>(467) 327 286 388</i></span></a>
-            <a class="contact__item" href="mailto:hi@skydrone.com"><span class="contact__ic"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg></span><span><b>Business Email</b><i>hi@skydrone.com</i></span></a>
+            <a class="contact__item" href="#" data-zy-credit><span class="contact__ic"><svg viewBox="0 0 24 24"><use href="#i-phone"/></svg></span><span><b>Phone Number</b><i>Available on request</i></span></a>
+            <a class="contact__item" href="#" data-zy-credit><span class="contact__ic"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg></span><span><b>Business Email</b><i>Available on request</i></span></a>
           </div>
         </div>
         <form class="form" id="bookForm" novalidate>
           <div class="form__grid">
             <label class="field"><span>Full Name</span><input type="text" name="name" placeholder="e.g. John Doe" required></label>
-            <label class="field"><span>Email</span><input type="email" name="email" placeholder="e.g. hello@skydrone.com" required></label>
+            <label class="field"><span>Email</span><input type="email" name="email" placeholder="e.g. Available on request" required></label>
             <label class="field"><span>Phone</span><input type="tel" name="phone" placeholder="e.g. +1 97 297 874"></label>
             <label class="field"><span>Gender</span><span class="sel"><select name="gender"><option value="">Select</option><option>Female</option><option>Male</option><option>Prefer not to say</option></select><svg viewBox="0 0 24 24" class="ic"><use href="#i-chev"/></svg></span></label>
             <label class="field"><span>Pick Date</span><input type="date" name="date"></label>
@@ -437,8 +437,8 @@
       <div class="ftr__brand">
         <a class="brand brand--light" href="#top"><svg class="brand__mark" viewBox="0 0 64 40"><use href="#i-logo"/></svg><span class="brand__word">Skydrone</span></a>
         <p class="ftr__addr">Studio 11 Russell Square<br>Thompsonside W6 7PR</p>
-        <p class="ftr__lbl">Phone Number:<br><a href="tel:+1467327286388">(467) 327 286 388</a></p>
-        <p class="ftr__lbl">Business Email:<br><a href="mailto:hi@skydrone.com">hi@skydrone.com</a></p>
+        <p class="ftr__lbl">Phone Number:<br><a href="#" data-zy-credit>Available on request</a></p>
+        <p class="ftr__lbl">Business Email:<br><a href="#" data-zy-credit>Available on request</a></p>
         <p class="ftr__legal"><button class="link-f" type="button" data-legal="gdpr">GDPR</button><button class="link-f" type="button" data-legal="privacy">Privacy policy</button><button class="link-f" type="button" data-legal="terms">Term &amp; Conditions</button></p>
       </div>
       <nav class="ftr__col" aria-label="Company"><h4>Company</h4><a href="#about">About</a><a href="#pilots">Career <em>New</em></a><a href="#stories">Review</a><a href="#pilots">Team</a></nav>
@@ -484,5 +484,17 @@
 <script src="ScrollTrigger.min.js"></script>
 <script src="lenis.min.js"></script>
 <script src="main.js"></script>
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('[data-zy-credit]');
+    if (!t) return;
+    e.preventDefault();
+    var b = document.querySelector('[aria-haspopup="dialog"], #creditBtn, #credits-open, [data-credits]');
+    if (b) b.click();
+  });
+})();
+</script>
 </body>
 </html>
